@@ -15,7 +15,7 @@ This repository is now a static HTML/CSS/JS website.
 ## Notes
 
 - No Node.js, Next.js, or build step is required.
-- Contact, signup, newsletter, and ticket forms are static placeholders unless you connect a backend service.
+- The signup and ticket forms submit through Web3Forms, using a separate access key for each form. If the service is unavailable, visitors can use the email links on those pages to contact the team instead.
 
 ## Caching headers
 
